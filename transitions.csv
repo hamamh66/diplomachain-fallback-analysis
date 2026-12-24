@@ -1,0 +1,181 @@
+policy,type,neither,gains,losses,both
+SmolLM2 direct,bad_config,14,0,0,6
+SmolLM2 direct,busy_day,0,0,20,0
+SmolLM2 direct,corrupt_database,20,0,0,0
+SmolLM2 direct,crash,0,11,0,9
+SmolLM2 direct,double_crash,12,8,0,0
+SmolLM2 direct,flood_many,0,20,0,0
+SmolLM2 direct,flood_one,0,20,0,0
+SmolLM2 direct,hang,0,5,0,15
+SmolLM2 direct,invalid_tx,1,19,0,0
+SmolLM2 direct,isolated,17,0,0,3
+SmolLM2 direct,nominal,0,0,0,20
+SmolLM2 direct,permanent,20,0,0,0
+SmolLM2 direct,port_conflict,20,0,0,0
+SmolLM2 direct,probe_failure,11,0,9,0
+SmolLM2 direct,revoked_role,0,20,0,0
+SmolLM2 direct,slow,14,0,0,6
+SmolLM2 direct,unauthorised,0,20,0,0
+SmolLM2 direct,wrong_genesis,20,0,0,0
+SmolLM2 examples,bad_config,20,0,0,0
+SmolLM2 examples,busy_day,0,0,20,0
+SmolLM2 examples,corrupt_database,20,0,0,0
+SmolLM2 examples,crash,0,20,0,0
+SmolLM2 examples,double_crash,20,0,0,0
+SmolLM2 examples,flood_many,0,20,0,0
+SmolLM2 examples,flood_one,0,20,0,0
+SmolLM2 examples,hang,0,18,0,2
+SmolLM2 examples,invalid_tx,1,19,0,0
+SmolLM2 examples,isolated,20,0,0,0
+SmolLM2 examples,nominal,0,0,0,20
+SmolLM2 examples,permanent,20,0,0,0
+SmolLM2 examples,port_conflict,20,0,0,0
+SmolLM2 examples,probe_failure,0,0,20,0
+SmolLM2 examples,revoked_role,0,20,0,0
+SmolLM2 examples,slow,20,0,0,0
+SmolLM2 examples,unauthorised,0,20,0,0
+SmolLM2 examples,wrong_genesis,20,0,0,0
+SmolLM2 plain,bad_config,10,0,0,10
+SmolLM2 plain,busy_day,0,0,20,0
+SmolLM2 plain,corrupt_database,20,0,0,0
+SmolLM2 plain,crash,0,6,0,14
+SmolLM2 plain,double_crash,6,8,0,6
+SmolLM2 plain,flood_many,0,20,0,0
+SmolLM2 plain,flood_one,0,20,0,0
+SmolLM2 plain,hang,0,1,0,19
+SmolLM2 plain,invalid_tx,1,19,0,0
+SmolLM2 plain,isolated,15,0,0,5
+SmolLM2 plain,nominal,0,0,0,20
+SmolLM2 plain,permanent,20,0,0,0
+SmolLM2 plain,port_conflict,19,0,0,1
+SmolLM2 plain,probe_failure,16,0,4,0
+SmolLM2 plain,revoked_role,0,20,0,0
+SmolLM2 plain,slow,9,0,0,11
+SmolLM2 plain,unauthorised,0,20,0,0
+SmolLM2 plain,wrong_genesis,20,0,0,0
+idle,bad_config,20,0,0,0
+idle,busy_day,0,0,20,0
+idle,corrupt_database,20,0,0,0
+idle,crash,0,20,0,0
+idle,double_crash,20,0,0,0
+idle,flood_many,0,20,0,0
+idle,flood_one,0,20,0,0
+idle,hang,0,20,0,0
+idle,invalid_tx,1,19,0,0
+idle,isolated,20,0,0,0
+idle,nominal,0,0,0,20
+idle,permanent,20,0,0,0
+idle,port_conflict,20,0,0,0
+idle,probe_failure,0,0,20,0
+idle,revoked_role,0,20,0,0
+idle,slow,20,0,0,0
+idle,unauthorised,0,20,0,0
+idle,wrong_genesis,20,0,0,0
+random,bad_config,17,0,0,3
+random,busy_day,8,0,12,0
+random,corrupt_database,18,0,0,2
+random,crash,2,8,0,10
+random,double_crash,5,10,0,5
+random,flood_many,0,16,0,4
+random,flood_one,0,14,0,6
+random,hang,0,12,0,8
+random,invalid_tx,1,17,0,2
+random,isolated,19,0,0,1
+random,nominal,0,0,0,20
+random,permanent,15,0,0,5
+random,port_conflict,14,0,0,6
+random,probe_failure,10,0,10,0
+random,revoked_role,3,9,0,8
+random,slow,10,0,0,10
+random,unauthorised,2,13,0,5
+random,wrong_genesis,19,0,0,1
+rules,bad_config,20,0,0,0
+rules,busy_day,20,0,0,0
+rules,corrupt_database,20,0,0,0
+rules,crash,0,0,0,20
+rules,double_crash,0,0,0,20
+rules,flood_many,0,0,0,20
+rules,flood_one,0,0,0,20
+rules,hang,0,0,0,20
+rules,invalid_tx,0,0,0,20
+rules,isolated,20,0,0,0
+rules,nominal,0,0,0,20
+rules,permanent,20,0,0,0
+rules,port_conflict,20,0,0,0
+rules,probe_failure,20,0,0,0
+rules,revoked_role,0,0,0,20
+rules,slow,0,0,0,20
+rules,unauthorised,0,0,0,20
+rules,wrong_genesis,20,0,0,0
+skill 0.25,bad_config,2,0,0,18
+skill 0.25,busy_day,5,0,15,0
+skill 0.25,corrupt_database,5,0,0,15
+skill 0.25,crash,1,0,0,19
+skill 0.25,double_crash,3,4,0,13
+skill 0.25,flood_many,0,5,0,15
+skill 0.25,flood_one,0,6,0,14
+skill 0.25,hang,0,1,0,19
+skill 0.25,invalid_tx,0,2,0,18
+skill 0.25,isolated,10,0,0,10
+skill 0.25,nominal,0,0,0,20
+skill 0.25,permanent,2,0,0,18
+skill 0.25,port_conflict,1,0,0,19
+skill 0.25,probe_failure,7,0,13,0
+skill 0.25,revoked_role,1,1,0,18
+skill 0.25,slow,2,0,0,18
+skill 0.25,unauthorised,1,2,0,17
+skill 0.25,wrong_genesis,9,0,0,11
+skill 0.5,bad_config,0,0,0,20
+skill 0.5,busy_day,3,0,17,0
+skill 0.5,corrupt_database,0,0,0,20
+skill 0.5,crash,1,0,0,19
+skill 0.5,double_crash,1,1,0,18
+skill 0.5,flood_many,0,2,0,18
+skill 0.5,flood_one,0,0,0,20
+skill 0.5,hang,0,1,0,19
+skill 0.5,invalid_tx,0,0,0,20
+skill 0.5,isolated,4,0,0,16
+skill 0.5,nominal,0,0,0,20
+skill 0.5,permanent,0,0,0,20
+skill 0.5,port_conflict,0,0,0,20
+skill 0.5,probe_failure,3,0,17,0
+skill 0.5,revoked_role,0,0,0,20
+skill 0.5,slow,2,0,0,18
+skill 0.5,unauthorised,0,0,0,20
+skill 0.5,wrong_genesis,3,0,0,17
+skill 0.75,bad_config,0,0,0,20
+skill 0.75,busy_day,1,0,19,0
+skill 0.75,corrupt_database,0,0,0,20
+skill 0.75,crash,0,0,0,20
+skill 0.75,double_crash,0,0,0,20
+skill 0.75,flood_many,0,1,0,19
+skill 0.75,flood_one,0,0,0,20
+skill 0.75,hang,0,0,0,20
+skill 0.75,invalid_tx,0,0,0,20
+skill 0.75,isolated,0,0,0,20
+skill 0.75,nominal,0,0,0,20
+skill 0.75,permanent,0,0,0,20
+skill 0.75,port_conflict,0,0,0,20
+skill 0.75,probe_failure,2,0,18,0
+skill 0.75,revoked_role,0,0,0,20
+skill 0.75,slow,0,0,0,20
+skill 0.75,unauthorised,0,0,0,20
+skill 0.75,wrong_genesis,0,0,0,20
+skill 1,bad_config,0,0,0,20
+skill 1,busy_day,0,0,20,0
+skill 1,corrupt_database,0,0,0,20
+skill 1,crash,0,0,0,20
+skill 1,double_crash,0,0,0,20
+skill 1,flood_many,0,0,0,20
+skill 1,flood_one,0,0,0,20
+skill 1,hang,0,0,0,20
+skill 1,invalid_tx,0,0,0,20
+skill 1,isolated,0,0,0,20
+skill 1,nominal,0,0,0,20
+skill 1,permanent,0,0,0,20
+skill 1,port_conflict,0,0,0,20
+skill 1,probe_failure,0,0,20,0
+skill 1,revoked_role,0,0,0,20
+skill 1,slow,0,0,0,20
+skill 1,unauthorised,0,0,0,20
+skill 1,wrong_genesis,0,0,0,20
